@@ -1,0 +1,7 @@
+equipo,horizonte,fechas_probadas,cobertura_90,error_modelo,error_ingenuo
+Price_Equipo1,1 mes,39,0.77,5.25,5.48
+Price_Equipo1,3 meses,39,0.67,11.44,11.86
+Price_Equipo1,6 meses,39,0.67,16.67,16.75
+Price_Equipo2,1 mes,39,0.87,4.28,4.24
+Price_Equipo2,3 meses,39,0.74,8.28,8.38
+Price_Equipo2,6 meses,39,0.82,11.92,12.29

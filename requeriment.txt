@@ -1,0 +1,7 @@
+Las librerias de python requeridas son las siguientes:
+pandas
+numpy
+matplotlib
+scikit-learn
+google-genai
+python-dotenv

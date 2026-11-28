@@ -1,0 +1,4 @@
+equipo,insumo,coeficiente,R2
+Price_Equipo1,Price_Y,0.994,0.9941
+Price_Equipo2,Price_Y,0.22,0.9892
+Price_Equipo2,Price_Z,0.772,0.9892

@@ -1,0 +1,11 @@
+equipo,insumos,error_%
+Price_Equipo1,X,10.49
+Price_Equipo1,Y,1.54
+Price_Equipo1,Z,19.74
+Price_Equipo1,Y+Z,1.53
+Price_Equipo1,X+Y+Z,1.51
+Price_Equipo2,X,15.01
+Price_Equipo2,Y,11.23
+Price_Equipo2,Z,4.16
+Price_Equipo2,Y+Z,1.52
+Price_Equipo2,X+Y+Z,1.51
